@@ -22,9 +22,7 @@
 export const navLinks: { label: string; href: string }[] = [
   { label: "Home",                 href: "/" },
   { label: "Services",             href: "/services/" },
-  { label: "Vehicle Compatibility",href: "/services/#compatibility" },
-  { label: "How It Works",         href: "/services/#how-it-works" },
-  { label: "Satellite Radio",      href: "/#satellite-radio" },
+  { label: "Products",             href: "/products/" },
   { label: "About Us",             href: "/about-us/" },
   { label: "FAQ",                  href: "/contact/#faq" },
   { label: "Contact",              href: "/contact/" },

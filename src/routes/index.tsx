@@ -14,7 +14,8 @@ import {
   Faq,
   FinalCta,
 } from "@/components/site/sections";
-import { HelpTopics, SavingsSection, CallDesk } from "@/components/site/help-sections";
+import { ProductShowcase } from "@/components/site/product-sections";
+import { SetupGuide, HelpTopics, SavingsSection, CallDesk } from "@/components/site/help-sections";
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -28,9 +29,11 @@ function Index() {
         <Hero />
         <AboutSplit />
         <Services />
+        <ProductShowcase />
         <HelpTopics />
         <Compatibility />
         <HowItWorks />
+        <SetupGuide />
         <CinematicBanner />
         <SavingsSection />
         <SupportSection />

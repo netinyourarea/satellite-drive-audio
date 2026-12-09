@@ -381,3 +381,76 @@ export function CallDesk() {
     </section>
   );
 }
+
+/* ------------------------- Setup and moving radios ------------------------ */
+
+const setupSteps = [
+  {
+    n: "01",
+    title: "Find your radio ID",
+    body: "Every satellite radio has an ID. We show you where to find it on the screen or on the tuner label.",
+  },
+  {
+    n: "02",
+    title: "Get your details ready",
+    body: "Keep your radio ID, your account details and the car's year, make and model handy.",
+  },
+  {
+    n: "03",
+    title: "Set up or move your radio",
+    body: "Setting up a new radio or moving one to a new car? We explain what to do, and when your service plan needs updating.",
+  },
+  {
+    n: "04",
+    title: "Check the signal",
+    body: "Once it is on, we help you confirm the channels play well and the antenna has a clear view of the sky.",
+  },
+];
+
+export function SetupGuide() {
+  return (
+    <section id="setup" className="border-y border-border bg-surface/30">
+      <div className="mx-auto max-w-[88rem] px-5 py-24 lg:px-10 lg:py-32">
+        <Reveal>
+          <p className="eyebrow">Setup and Moving</p>
+          <h2 className="mt-5 max-w-2xl text-3xl leading-tight font-extrabold sm:text-4xl lg:text-[2.75rem]">
+            Setting up, or moving your radio to a new car
+          </h2>
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
+            New radio, new car, or a different tuner kit? Here is what to have ready and how we can
+            help you through it.
+          </p>
+        </Reveal>
+
+        <ol className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+          {setupSteps.map((s, i) => (
+            <Reveal as="li" key={s.n} delay={i * 100}>
+              <div className="panel h-full p-7">
+                <span className="font-display text-xs font-bold tracking-[0.2em] text-primary">
+                  {s.n}
+                </span>
+                <h3 className="mt-3 text-lg font-bold">{s.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{s.body}</p>
+              </div>
+            </Reveal>
+          ))}
+        </ol>
+
+        <Reveal delay={200}>
+          <div className="mt-10 flex flex-col items-start justify-between gap-4 rounded-2xl border border-border bg-background/50 p-6 sm:flex-row sm:items-center">
+            <p className="max-w-xl text-sm leading-relaxed text-muted-foreground">
+              Not sure which step you are on? Call us and we will guide you. Changes to your service
+              plan are made with your service provider.
+            </p>
+            <a
+              href={`tel:${SITE_PHONE.raw}`}
+              className="inline-flex shrink-0 items-center gap-2 text-sm font-bold text-primary"
+            >
+              Call {SITE_PHONE.display} <ArrowRight className="size-4" />
+            </a>
+          </div>
+        </Reveal>
+      </div>
+    </section>
+  );
+}

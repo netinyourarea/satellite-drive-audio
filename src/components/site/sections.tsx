@@ -129,7 +129,7 @@ export function Hero() {
             className="hero-fade-up-2 mt-5 font-extrabold leading-[1.06] tracking-tight"
             style={{ fontSize: "clamp(2.4rem, 4.5vw, 3.6rem)", color: "#ffffff" }}
           >
-            Enjoy Your{" "}
+            Better{" "}
             <span
               style={{
                 backgroundImage:
@@ -139,10 +139,10 @@ export function Hero() {
                 backgroundClip: "text",
               }}
             >
-              Car Radio
+              Car Radio,
             </span>
             <br />
-            Again
+            Better Drives
           </h1>
 
           {/* Body Paragraph */}
@@ -150,8 +150,8 @@ export function Hero() {
             className="hero-fade-up-3 mt-4 text-base leading-relaxed"
             style={{ color: "oklch(0.9 0.005 80 / 0.88)" }}
           >
-            We help you set up, fix and understand the radio in your car. Call us, tell us what
-            you drive, and we'll walk you through it step by step.
+            We help with satellite radio setup, signal problems and car audio upgrades. Call us, tell
+            us what you drive, and we'll guide you step by step.
           </p>
 
           {/* Key Benefit Highlights */}
@@ -233,12 +233,12 @@ export function AboutSplit() {
           <Reveal delay={100}>
             <div className="mt-7 space-y-5 text-base leading-relaxed text-muted-foreground">
               <p>
-                The radio in a car used to be a simple dial. Today it has many channels, apps and
-                buttons, and it's hard to know what yours can do.
+                The radio in a car used to be a simple dial. Today it is part of a screen, speakers and
+                an antenna, and it's hard to know what yours can do or what would improve it.
               </p>
               <p>
-                We're here to help. Tell us the year, make and model of your car, and we'll explain
-                what it can do and what your options are.
+                We help with satellite radio equipment, vehicle audio and everyday questions. Tell us the
+                year, make and model of your car, and we'll explain what fits and what your options are.
               </p>
               <p>
                 No pressure and no technical words. Just clear answers from people who do this
@@ -292,29 +292,29 @@ export function AboutSplit() {
 const services = [
   {
     n: "01",
-    title: "Radio Help",
-    body: "Learn how satellite radio works, what you get with it, and if it's right for you.",
+    title: "Radio Setup and Equipment",
+    body: "Learn how satellite radio works, which tuner kit suits your car, and what you need to get it running.",
     img: svcRadio,
     alt: "Car infotainment screen showing a radio interface at night",
   },
   {
     n: "02",
     title: "Will It Work in My Car?",
-    body: "Tell us the year, make and model of your car. We'll explain which options may suit it.",
+    body: "Tell us the year, make and model of your car. We'll explain which radios, head units and speakers may suit it.",
     img: svcWheel,
     alt: "Close-up of steering wheel audio control buttons in a modern car",
   },
   {
     n: "03",
-    title: "Getting Started",
-    body: "We explain how to turn your radio on, and what details you'll need to have ready.",
+    title: "Signal and Antenna Help",
+    body: "Dropouts or a weak signal? We'll talk through antenna placement, cables and the usual causes.",
     img: svcConsole,
     alt: "Center console rotary controller and digital display in a premium car",
   },
   {
     n: "04",
     title: "Help With Your Car Audio",
-    body: "Confused by a button, a setting or a screen? We'll help you figure it out.",
+    body: "Thinking about a touchscreen, speakers or a subwoofer? Or confused by a setting? We'll help you work it out.",
     img: svcAudio,
     alt: "Premium car door speaker grille with ambient lighting",
   },
@@ -386,23 +386,37 @@ export function Services() {
 const years = Array.from({ length: 30 }, (_, i) => `${2026 - i}`);
 const makes = [
   "Acura",
+  "Alfa Romeo",
   "Audi",
+  "Bentley",
   "BMW",
+  "Buick",
+  "Cadillac",
   "Chevrolet",
   "Chrysler",
   "Dodge",
+  "Fiat",
   "Ford",
   "Genesis",
   "GMC",
   "Honda",
   "Hyundai",
+  "Infiniti",
+  "Jaguar",
   "Jeep",
   "Kia",
+  "Land Rover",
   "Lexus",
+  "Lincoln",
   "Mazda",
   "Mercedes-Benz",
+  "Mini",
+  "Mitsubishi",
   "Nissan",
+  "Polestar",
+  "Porsche",
   "Ram",
+  "Rivian",
   "Subaru",
   "Tesla",
   "Toyota",
@@ -568,22 +582,22 @@ const steps = [
   {
     n: "01",
     title: "Tell us about your car",
-    body: "Give us the year, make and model.",
+    body: "Give us the year, make and model, and what you want from your audio.",
   },
   {
     n: "02",
-    title: "See your options",
-    body: "We explain what you can choose from, in plain words.",
+    title: "Check compatibility",
+    body: "We look at what fits your car and explain your options in plain words.",
   },
   {
     n: "03",
     title: "Get clear help",
-    body: "We walk you through each step and tell you what to expect.",
+    body: "We answer your questions and walk you through each step, from setup to signal.",
   },
   {
     n: "04",
-    title: "Enjoy your music",
-    body: "Get back on the road with the sound you wanted.",
+    title: "Enquire and enjoy",
+    body: "Call us about the equipment you've chosen, then get back on the road with better sound.",
   },
 ];
 
@@ -644,8 +658,8 @@ export function CinematicBanner() {
         </Reveal>
         <Reveal delay={110}>
           <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-white/90">
-            Whether it's the daily commute or a weekend trip, the right radio makes every drive
-            better. We'll help you get yours working.
+            Whether it's the daily commute or a weekend trip, the right radio and speakers make every
+            drive better. We'll help you choose and get them working.
           </p>
         </Reveal>
         <Reveal delay={200}>
@@ -667,22 +681,22 @@ const benefits = [
   {
     icon: Compass,
     title: "Clear Answers",
-    body: "We tell you what's available and what it means.",
+    body: "We explain the equipment and options so you know what you're choosing.",
   },
   {
     icon: Car,
     title: "Made for Your Car",
-    body: "Our advice fits your car, not just any car.",
+    body: "We check compatibility for your year, make and model first.",
   },
   {
     icon: Sparkles,
     title: "Easy and Simple",
-    body: "One call, clear steps and no confusing words.",
+    body: "Easy to reach by phone, with clear steps and no confusing words.",
   },
   {
     icon: LifeBuoy,
     title: "A Real Person",
-    body: "We stay with you until your question is answered.",
+    body: "A real person who stays with you until your question is answered.",
   },
 ];
 
@@ -707,7 +721,7 @@ export function SupportSection() {
           <Reveal delay={80}>
             <p className="eyebrow">Why Choose Us</p>
             <h2 className="mt-5 text-3xl leading-tight font-extrabold sm:text-4xl lg:text-[2.75rem]">
-              Help that's easy to use
+              Why people call us
             </h2>
           </Reveal>
           <ul className="mt-10 grid gap-6 sm:grid-cols-2">
@@ -896,7 +910,7 @@ const faqs = [
   },
   {
     q: "How do I turn it on?",
-    a: "You'll usually need your radio's ID, a plan, and a few personal details. We'll tell you each step and what to have ready.",
+    a: "You'll usually need your radio's ID, a service plan, and a few personal details. We'll tell you each step and what to have ready. Moving to a new car? See the setup section above.",
   },
   {
     q: "Can you help me choose?",
@@ -971,13 +985,13 @@ export function FinalCta() {
         <div className="panel mx-auto max-w-4xl p-9 text-center sm:p-14">
           <Reveal>
             <h2 className="text-3xl leading-tight font-extrabold sm:text-4xl lg:text-5xl">
-              Ready to get your radio working?
+              Questions about your radio or car audio?
             </h2>
           </Reveal>
           <Reveal delay={100}>
             <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground">
-              Give us a call. We'll explain your options in plain words, and you decide what to do.
-              One call is usually enough.
+              Call us for product information, equipment guidance and help with your setup. We'll explain
+              your options in plain words, and you decide what to do.
             </p>
           </Reveal>
           <Reveal delay={180}>
