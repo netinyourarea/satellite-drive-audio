@@ -24,57 +24,57 @@ const helpTopics = [
   {
     id: "billing",
     icon: CreditCard,
-    label: "Incorrect Billing",
+    label: "Billing Problem",
     points: [
-      "Unexpected or higher-than-expected renewal charges",
-      "Clarify monthly vs. annual pricing breakdowns",
-      "Update payment method & billing dispute assistance",
+      "Charged more than you expected",
+      "Understand monthly and yearly prices",
+      "Change your card or ask about a charge",
     ],
-    cta: "Call billing support",
+    cta: "Call about billing",
   },
   {
     id: "cancel",
     icon: Ban,
-    label: "Cancel Subscription",
+    label: "Cancel My Plan",
     points: [
-      "Inquire about subscription cancellation terms",
-      "Stop automatic renewal on vehicle systems",
-      "Transfer service to a new car or replacement receiver",
+      "Learn how cancelling works",
+      "Stop your plan from renewing",
+      "Move your service to a new car or radio",
     ],
-    cta: "Call cancellation help",
+    cta: "Call to cancel",
   },
   {
     id: "plans",
     icon: Music2,
-    label: "Know About Plans",
+    label: "Plans and Prices",
     points: [
-      "Save up to 40%–50% with eligible annual rates",
-      "Single vehicle, multi-car & fleet options",
-      "Check promotional discount vouchers & channel line-ups",
+      "Ask about yearly plans that cost less",
+      "Plans for one car, many cars or a business",
+      "Ask about current offers and channels",
     ],
-    cta: "Call to compare plans",
+    cta: "Call about plans",
   },
   {
     id: "signal",
     icon: RadioTower,
-    label: "Not Working / Signal Help",
+    label: "Radio Not Working",
     points: [
-      "Fix “No Signal”, “Check Antenna”, or loading errors",
-      "Preview Channel 184 audio test guidance",
-      "Request a satellite signal refresh or radio activation",
+      "Fix “No Signal”, “Check Antenna” or loading messages",
+      "Learn how to test your radio on Channel 184",
+      "Ask for a signal refresh or to turn your radio on",
     ],
-    cta: "Call technical support",
+    cta: "Call for help",
   },
   {
     id: "parts",
     icon: Wrench,
-    label: "Shop Parts & Hardware",
+    label: "Parts",
     points: [
-      "Magnetic car antennas & replacement power cords",
-      "Bluetooth dashboard docks & mounting cradles",
-      "Expert advice on compatibility for your car make/model",
+      "Car antennas and power cords",
+      "Dashboard docks and holders",
+      "Advice on what fits your car",
     ],
-    cta: "Inquire about parts",
+    cta: "Call about parts",
   },
 ];
 
@@ -86,9 +86,9 @@ export function HelpTopics() {
   return (
     <section id="help-topics" className="mx-auto max-w-[88rem] px-5 py-24 lg:px-10 lg:py-32">
       <Reveal>
-        <p className="eyebrow">Select Your Issue Below</p>
+        <p className="eyebrow">Pick a Topic</p>
         <h2 className="mt-5 max-w-2xl text-3xl leading-tight font-extrabold sm:text-4xl lg:text-[2.75rem]">
-          What Can We Help You With Today?
+          What do you need help with?
         </h2>
       </Reveal>
 
@@ -157,30 +157,30 @@ export function HelpTopics() {
 
 const featuredSaving = {
   icon: BadgePercent,
-  title: "Save Up to 40%",
-  body: "Cut your annual cost with up to 40% off eligible annual plans. Terms apply.",
+  title: "Save on Your Plan",
+  body: "Yearly plans can cost less than paying month by month. Ask us what you may qualify for.",
 };
 
 const savingsIdeas = [
   {
     icon: Users,
-    title: "Bigger Family Savings",
-    body: "Combine eligible systems and cut your overall subscription cost with a family plan.",
+    title: "Save as a Family",
+    body: "Put more than one radio on a plan and pay less overall.",
   },
   {
     icon: Trophy,
-    title: "Pay Less for Sports",
-    body: "Enjoy sports coverage for less. Check current promotional pricing and eligibility.",
+    title: "Sports for Less",
+    body: "Ask about current offers on sports channels.",
   },
   {
     icon: TrendingDown,
-    title: "Lower Your Monthly Cost",
-    body: "Explore available plans that can help reduce your monthly subscription expense.",
+    title: "Pay Less Each Month",
+    body: "See if there is a plan that costs you less every month.",
   },
   {
     icon: Layers,
-    title: "More Savings, Less Hassle",
-    body: "Bundle eligible systems, lower your overall cost, and get help finding available savings.",
+    title: "Easy Savings",
+    body: "Put your radios together on one plan, and we'll help you find the best price.",
   },
 ];
 
@@ -201,13 +201,13 @@ export function SavingsSection() {
       <div className="mx-auto max-w-[88rem] px-5 py-24 lg:px-10 lg:py-32">
         <Reveal>
           <p className="eyebrow" style={{ color: "oklch(0.85 0.15 65)" }}>
-            Savings Opportunities
+            Save Money
           </p>
           <h2 className="mt-5 max-w-2xl text-3xl leading-tight font-extrabold text-white sm:text-4xl lg:text-[2.75rem]">
-            Ways You May Lower Your Satellite Radio Cost
+            Ways to pay less for your radio
           </h2>
           <p className="mt-5 max-w-xl text-sm leading-relaxed text-white/70">
-            Explore these savings options — check current eligibility and pricing.
+            Ask us which of these you may qualify for.
           </p>
         </Reveal>
 
@@ -262,8 +262,8 @@ export function SavingsSection() {
 
         <Reveal delay={200}>
           <p className="mt-8 max-w-3xl text-xs leading-relaxed text-white/50">
-            Offers vary. Eligibility, pricing, and duration are not guaranteed on this page. Plans
-            are typically sold separately from satellite radio hardware.
+            Offers change over time and may not be available to everyone. Prices on this page are
+            not promises.
           </p>
           <p
             className="mt-4 rounded-xl px-5 py-3 text-center text-xs font-bold"
@@ -273,8 +273,7 @@ export function SavingsSection() {
               color: "oklch(0.85 0.1 25)",
             }}
           >
-            Note: Plans are sold separately from satellite radio hardware. Pricing is not
-            guaranteed on this page.
+            Note: Plans are sold separately from the radio itself.
           </p>
         </Reveal>
       </div>
@@ -285,10 +284,10 @@ export function SavingsSection() {
 /* -------------------------------- Call desk ------------------------------- */
 
 const callReasons = [
-  "Call to activate your radio",
-  "Call for billing issue",
-  "Live cancellation help now",
-  "Cancel your subs today",
+  "Turn on your radio",
+  "Ask about a charge",
+  "Get help cancelling",
+  "Cancel your plan",
 ];
 
 export function CallDesk() {
@@ -315,12 +314,11 @@ export function CallDesk() {
                 Need Help?
               </p>
               <h2 className="mt-5 text-3xl leading-tight font-extrabold text-white sm:text-4xl lg:text-[2.75rem]">
-                Call for Assistance
+                Give us a call
               </h2>
               <p className="mt-5 max-w-lg text-sm leading-relaxed text-white/75 sm:text-base">
-                Representatives can help with common satellite radio questions — activation, signal
-                issues, subscription billing, and plan options. Use the masked number below to
-                speak with someone about your situation. Offers and availability may vary.
+                We can help with turning on your radio, signal problems, billing and plans. Call
+                the number below and tell us what's going on.
               </p>
             </Reveal>
             <Reveal delay={100}>
@@ -354,7 +352,7 @@ export function CallDesk() {
               }}
             >
               <p className="text-[0.7rem] font-bold tracking-[0.22em] text-white/60 uppercase">
-                Toll-free directory number
+                Toll-free number
               </p>
               <a
                 href={`tel:${SITE_PHONE.raw}`}
@@ -374,7 +372,7 @@ export function CallDesk() {
               </a>
               <p className="mt-6 flex items-start justify-center gap-2 text-xs leading-relaxed text-white/60">
                 <Clock className="mt-0.5 size-3.5 shrink-0" />
-                Toll-free · Common radio models · Ask about hours when you call
+                Toll-free · Mon–Fri 8 AM–8 PM ET · Sat 9 AM–5 PM ET
               </p>
             </div>
           </Reveal>

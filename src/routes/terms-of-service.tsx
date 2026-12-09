@@ -17,22 +17,22 @@ function TermsOfServicePage() {
         
         <div className="mt-8 space-y-6 text-sm leading-relaxed text-muted-foreground">
           <p>
-            Welcome to Satellite Drive Audio (satellitedriveaudio.com). By using our website and assistance services, you agree to these Terms of Service.
+            By using this website and our help service, you agree to these terms.
           </p>
 
-          <h2 className="text-xl font-bold text-foreground">1. Independent Service Disclaimer</h2>
+          <h2 className="text-xl font-bold text-foreground">1. We Are Independent</h2>
           <p>
-            Satellite Drive Audio is an independent assistance and guidance platform. We are not an automobile manufacturer, satellite radio broadcast service, or affiliated with any specific brand unless explicitly stated.
+            We are an independent help service. We are not a car maker or a satellite radio company, and we are not part of any brand unless we say so.
           </p>
 
-          <h2 className="text-xl font-bold text-foreground">2. Guidance Purpose Only</h2>
+          <h2 className="text-xl font-bold text-foreground">2. General Advice Only</h2>
           <p>
-            All compatibility findings and service explanations are provided for general informational guidance only. Vehicle equipment can vary by trim level and manufacture date.
+            Our answers are general advice only. Cars can differ by model and by the year they were made.
           </p>
 
           <h2 className="text-xl font-bold text-foreground">3. Contact</h2>
           <p>
-            Questions? Call {SITE_PHONE.display}.
+            Questions? Call us at {SITE_PHONE.display}.
           </p>
         </div>
       </main>

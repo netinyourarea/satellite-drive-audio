@@ -35,8 +35,7 @@ export function SiteFooter() {
               <span className="font-display text-base font-extrabold">SATELLITE DRIVE AUDIO</span>
             </Link>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-muted-foreground">
-              An independent assistance platform helping drivers understand satellite radio and
-              connected entertainment options for their vehicles.
+              Friendly, independent help for the radio in your car.
             </p>
             <ul className="mt-6 space-y-3 text-sm text-muted-foreground">
               <li className="flex items-start gap-3">
@@ -73,19 +72,16 @@ export function SiteFooter() {
 
         <div className="mt-14 rounded-2xl border border-border bg-background/50 p-6">
           <p className="text-xs leading-relaxed text-muted-foreground">
-            <span className="font-semibold text-foreground/90">Disclosure:</span> Satellite Drive Audio is
-            an independent assistance platform. We are not an automobile manufacturer, a satellite
-            radio provider, or affiliated with any specific vehicle brand or entertainment service
-            provider unless explicitly stated. All third-party names, logos, and trademarks are the
-            property of their respective owners and are referenced for identification purposes only.
-            Compatibility information is provided for general guidance and may vary by vehicle,
-            trim, and equipment.
+            <span className="font-semibold text-foreground/90">Please note:</span> We are an
+            independent help service. We are not a car maker or a satellite radio company, and we
+            are not part of any brand unless we say so. All other names and logos belong to their
+            owners. Our advice is general and may differ for your car.
           </p>
         </div>
 
         <div className="mt-8 flex flex-col gap-3 border-t border-border pt-8 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} Satellite Drive Audio. All rights reserved.</p>
-          <p>Independent in-car entertainment assistance</p>
+          <p>Independent car radio help</p>
         </div>
       </div>
     </footer>

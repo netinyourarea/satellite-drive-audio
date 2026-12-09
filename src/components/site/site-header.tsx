@@ -120,7 +120,7 @@ export function SiteHeader() {
                 scrolled ? "text-muted-foreground" : "text-white/70"
               }`}
             >
-              In-Car Entertainment Assistance
+              Car radio help
             </span>
           </span>
         </Link>

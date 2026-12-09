@@ -36,9 +36,9 @@ import ctaDash from "@/assets/cta-dash.jpg";
 /* ---------------------------------- Hero --------------------------------- */
 
 const stats = [
-  { value: "50K+", label: "Drivers Helped" },
-  { value: "98%", label: "Satisfaction Rate" },
-  { value: "Mon–Sat", label: "Live Support" },
+  { value: "Mon–Sat", label: "We're Open" },
+  { value: "Free", label: "First Call" },
+  { value: "Plain", label: "Simple Answers" },
 ];
 
 export function Hero() {
@@ -120,7 +120,7 @@ export function Hero() {
                 className="size-2 rounded-full animate-pulse"
                 style={{ background: "oklch(0.85 0.15 65)", boxShadow: "0 0 8px oklch(0.85 0.15 65)" }}
               />
-              Satellite Radio &amp; Connected Drive
+              Friendly help for your car radio
             </span>
           </div>
 
@@ -129,7 +129,7 @@ export function Hero() {
             className="hero-fade-up-2 mt-5 font-extrabold leading-[1.06] tracking-tight"
             style={{ fontSize: "clamp(2.4rem, 4.5vw, 3.6rem)", color: "#ffffff" }}
           >
-            Bring More{" "}
+            Enjoy Your{" "}
             <span
               style={{
                 backgroundImage:
@@ -139,10 +139,10 @@ export function Hero() {
                 backgroundClip: "text",
               }}
             >
-              Entertainment
+              Car Radio
             </span>
             <br />
-            to Every Drive
+            Again
           </h1>
 
           {/* Body Paragraph */}
@@ -150,17 +150,17 @@ export function Hero() {
             className="hero-fade-up-3 mt-4 text-base leading-relaxed"
             style={{ color: "oklch(0.9 0.005 80 / 0.88)" }}
           >
-            Satellite Drive Audio helps drivers explore satellite radio and connected
-            entertainment options, understand what their vehicle supports, and get started — without the guesswork.
+            We help you set up, fix and understand the radio in your car. Call us, tell us what
+            you drive, and we'll walk you through it step by step.
           </p>
 
           {/* Key Benefit Highlights */}
           <div className="hero-fade-up-3 mt-6 grid gap-2.5 sm:grid-cols-2">
             {[
-              "Vehicle-Specific Guidance",
-              "Plain Language Explanation",
-              "Independent Support",
-              "No-Obligation Consultation",
+              "Help for your exact car",
+              "Easy-to-follow answers",
+              "Independent and unbiased",
+              "No pressure to buy",
             ].map((text) => (
               <div key={text} className="flex items-center gap-2.5 text-xs font-semibold text-white/90">
                 <span
@@ -225,36 +225,33 @@ export function AboutSplit() {
       <div className="grid items-center gap-12 lg:grid-cols-[1fr_1.05fr] lg:gap-20">
         <div>
           <Reveal>
-            <p className="eyebrow">Who We Are</p>
+            <p className="eyebrow">About Us</p>
             <h2 className="mt-5 text-3xl leading-tight font-extrabold sm:text-4xl lg:text-[2.75rem]">
-              Make Every Drive More Enjoyable
+              Car radios shouldn't be confusing
             </h2>
           </Reveal>
           <Reveal delay={100}>
             <div className="mt-7 space-y-5 text-base leading-relaxed text-muted-foreground">
               <p>
-                Cars have changed. What used to be a simple AM/FM dial is now a connected system
-                with satellite channels, streaming, navigation audio and steering-wheel controls —
-                and most drivers never learn what their vehicle can actually do.
+                The radio in a car used to be a simple dial. Today it has many channels, apps and
+                buttons, and it's hard to know what yours can do.
               </p>
               <p>
-                We sit on the customer's side of that conversation. We explain how satellite radio
-                and connected entertainment generally work, help you understand which options may be
-                relevant for your specific year, make and model, and walk you through the steps in
-                plain language.
+                We're here to help. Tell us the year, make and model of your car, and we'll explain
+                what it can do and what your options are.
               </p>
               <p>
-                No pressure, no jargon, no assumptions about what you already know — just clear
-                guidance from people who spend their days inside vehicle entertainment systems.
+                No pressure and no technical words. Just clear answers from people who do this
+                every day.
               </p>
             </div>
           </Reveal>
           <Reveal delay={180}>
             <dl className="mt-10 grid grid-cols-2 gap-6 border-t border-border pt-8 sm:grid-cols-3">
               {[
-                ["Vehicle-first", "Guidance shaped by your car"],
-                ["Plain language", "Explained without jargon"],
-                ["Independent", "Not tied to one provider"],
+                ["Your car first", "Help based on what you drive"],
+                ["Simple words", "No jargon"],
+                ["Independent", "Not tied to one company"],
               ].map(([t, d]) => (
                 <div key={t}>
                   <dt className="font-display text-sm font-bold text-primary">{t}</dt>
@@ -278,9 +275,9 @@ export function AboutSplit() {
               />
             </div>
             <div className="panel absolute -bottom-6 left-4 max-w-[16rem] p-5 sm:left-8">
-              <p className="font-display text-sm font-bold">Built around your vehicle</p>
+              <p className="font-display text-sm font-bold">Made for your car</p>
               <p className="mt-1.5 text-xs leading-relaxed text-muted-foreground">
-                Every conversation starts with what you drive, not with a product list.
+                We always start with your car, not a sales pitch.
               </p>
             </div>
           </div>
@@ -295,29 +292,29 @@ export function AboutSplit() {
 const services = [
   {
     n: "01",
-    title: "Satellite Radio Assistance",
-    body: "Understand how satellite radio works, what it typically includes, and whether it fits the way you drive and listen.",
+    title: "Radio Help",
+    body: "Learn how satellite radio works, what you get with it, and if it's right for you.",
     img: svcRadio,
     alt: "Car infotainment screen showing a radio interface at night",
   },
   {
     n: "02",
-    title: "Vehicle Compatibility Guidance",
-    body: "Share your year, make and model and we help you interpret which entertainment options may be relevant to your vehicle.",
+    title: "Will It Work in My Car?",
+    body: "Tell us the year, make and model of your car. We'll explain which options may suit it.",
     img: svcWheel,
     alt: "Close-up of steering wheel audio control buttons in a modern car",
   },
   {
     n: "03",
-    title: "Account & Activation Guidance",
-    body: "We walk you through what the general activation process looks like and what information is usually required.",
+    title: "Getting Started",
+    body: "We explain how to turn your radio on, and what details you'll need to have ready.",
     img: svcConsole,
     alt: "Center console rotary controller and digital display in a premium car",
   },
   {
     n: "04",
-    title: "In-Car Entertainment Support",
-    body: "Questions about audio settings, connected features or controls? We help you make sense of your system.",
+    title: "Help With Your Car Audio",
+    body: "Confused by a button, a setting or a screen? We'll help you figure it out.",
     img: svcAudio,
     alt: "Premium car door speaker grille with ambient lighting",
   },
@@ -329,15 +326,14 @@ export function Services() {
       <div className="mx-auto max-w-[88rem] px-5 py-24 lg:px-10 lg:py-32">
         <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
           <Reveal>
-            <p className="eyebrow">Services</p>
+            <p className="eyebrow">What We Do</p>
             <h2 className="mt-5 max-w-xl text-3xl leading-tight font-extrabold sm:text-4xl lg:text-[2.75rem]">
-              What We Can Help You With
+              How we can help
             </h2>
           </Reveal>
           <Reveal delay={100}>
             <p className="max-w-sm text-sm leading-relaxed text-muted-foreground">
-              Four focused areas of assistance, each designed to remove a specific point of
-              confusion from the in-car entertainment experience.
+              Four ways we can make your car radio easier to use.
             </p>
           </Reveal>
         </div>
@@ -421,11 +417,11 @@ export function Compatibility() {
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!form.year || !form.make || !form.model.trim()) {
-      setResult("Please add your vehicle year, make and model so we can review it properly.");
+      setResult("Please fill in the year, make and model of your car.");
       return;
     }
     setResult(
-      `Thanks — we've noted your ${form.year} ${form.make} ${form.model.trim()}. A specialist will review the entertainment options that may be relevant to this vehicle and follow up with clear guidance.`,
+      `Thank you. We've got your ${form.year} ${form.make} ${form.model.trim()}. Someone will look at it and get back to you with simple answers.`,
     );
   };
 
@@ -451,24 +447,23 @@ export function Compatibility() {
         <div className="grid items-center gap-12 lg:grid-cols-[1fr_1fr] lg:gap-20">
           <div>
             <Reveal>
-              <p className="eyebrow">Compatibility</p>
+              <p className="eyebrow">Your Car</p>
               <h2 className="mt-5 text-3xl leading-tight font-extrabold text-white sm:text-4xl lg:text-[2.75rem]">
-                Not Sure What Your Vehicle Supports?
+                Not sure what your car can do?
               </h2>
             </Reveal>
             <Reveal delay={100}>
               <p className="mt-6 max-w-lg text-base leading-relaxed text-white/85">
-                Entertainment features vary widely by year, model and trim — two identical-looking
-                vehicles can be equipped very differently. Share a few basic details and we'll help
-                you understand which options may be relevant to yours.
+                Two cars that look the same can have different radios. Tell us a few details about
+                yours and we'll explain what it may be able to do.
               </p>
             </Reveal>
             <Reveal delay={160}>
               <ul className="mt-8 space-y-3">
                 {[
-                  "Takes under a minute — no account required",
-                  "Guidance based on year, make and model",
-                  "A specialist reviews and explains the result",
+                  "Takes less than a minute",
+                  "Just your car's year, make and model",
+                  "A person reads it and gets back to you",
                 ].map((t) => (
                   <li key={t} className="flex items-start gap-3 text-sm text-white/85">
                     <ShieldCheck className="mt-0.5 size-4 shrink-0 text-primary" />
@@ -486,9 +481,9 @@ export function Compatibility() {
                   <Search className="size-4 text-primary" />
                 </span>
                 <div className="min-w-0">
-                  <p className="font-display text-sm font-bold">Vehicle Compatibility Check</p>
+                  <p className="font-display text-sm font-bold">Tell Us About Your Car</p>
                   <p className="truncate text-xs text-muted-foreground">
-                    Step 1 of 1 · Basic vehicle details
+                    Just three quick questions
                   </p>
                 </div>
               </div>
@@ -497,7 +492,7 @@ export function Compatibility() {
                 <div className="grid gap-4 sm:grid-cols-2">
                   <label className="block">
                     <span className="mb-2 block text-xs font-semibold tracking-wide text-muted-foreground uppercase">
-                      Vehicle Year
+                      Year
                     </span>
                     <select
                       className={field}
@@ -514,7 +509,7 @@ export function Compatibility() {
                   </label>
                   <label className="block">
                     <span className="mb-2 block text-xs font-semibold tracking-wide text-muted-foreground uppercase">
-                      Vehicle Make
+                      Make
                     </span>
                     <select
                       className={field}
@@ -532,7 +527,7 @@ export function Compatibility() {
                 </div>
                 <label className="block">
                   <span className="mb-2 block text-xs font-semibold tracking-wide text-muted-foreground uppercase">
-                    Vehicle Model
+                    Model
                   </span>
                   <input
                     className={field}
@@ -547,7 +542,7 @@ export function Compatibility() {
                 type="submit"
                 className="mt-7 w-full rounded-full bg-primary px-6 py-4 text-sm font-bold text-primary-foreground transition-transform duration-200 hover:scale-[1.01]"
               >
-                Check Compatibility
+                Send
               </button>
 
               {result && (
@@ -557,7 +552,7 @@ export function Compatibility() {
               )}
 
               <p className="mt-4 text-[0.7rem] leading-relaxed text-muted-foreground">
-                Results are general guidance only and may vary by trim and installed equipment.
+                This is general advice. Every car is a little different.
               </p>
             </form>
           </Reveal>
@@ -572,23 +567,23 @@ export function Compatibility() {
 const steps = [
   {
     n: "01",
-    title: "Tell us about your vehicle",
-    body: "Year, make and model — that's the starting point for everything we look at.",
+    title: "Tell us about your car",
+    body: "Give us the year, make and model.",
   },
   {
     n: "02",
-    title: "Explore available options",
-    body: "We outline the entertainment paths that may apply, in plain, comparable terms.",
+    title: "See your options",
+    body: "We explain what you can choose from, in plain words.",
   },
   {
     n: "03",
-    title: "Get personalized guidance",
-    body: "A specialist explains the steps, the requirements and what to expect along the way.",
+    title: "Get clear help",
+    body: "We walk you through each step and tell you what to expect.",
   },
   {
     n: "04",
-    title: "Enjoy the drive",
-    body: "Settle in with the audio and connected features you actually wanted from the start.",
+    title: "Enjoy your music",
+    body: "Get back on the road with the sound you wanted.",
   },
 ];
 
@@ -597,9 +592,9 @@ export function HowItWorks() {
     <section id="how-it-works" className="border-y border-border bg-surface/30">
       <div className="mx-auto max-w-[88rem] px-5 py-24 lg:px-10 lg:py-32">
         <Reveal>
-          <p className="eyebrow">Process</p>
+          <p className="eyebrow">How It Works</p>
           <h2 className="mt-5 max-w-2xl text-3xl leading-tight font-extrabold sm:text-4xl lg:text-[2.75rem]">
-            Getting Started Is Simple
+            It's easy to get started
           </h2>
         </Reveal>
 
@@ -644,13 +639,13 @@ export function CinematicBanner() {
       <div className="mx-auto max-w-[88rem] px-5 py-28 text-center lg:px-10 lg:py-44">
         <Reveal>
           <h2 className="mx-auto max-w-3xl text-4xl leading-[1.05] font-extrabold text-white sm:text-5xl lg:text-6xl">
-            Your Drive. Your Soundtrack.
+            Good music makes the road shorter.
           </h2>
         </Reveal>
         <Reveal delay={110}>
           <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-white/90">
-            Long commutes, weekend routes, the school run — the right entertainment setup makes the
-            same road feel different. We'll help you find the one that fits your vehicle.
+            Whether it's the daily commute or a weekend trip, the right radio makes every drive
+            better. We'll help you get yours working.
           </p>
         </Reveal>
         <Reveal delay={200}>
@@ -671,23 +666,23 @@ export function CinematicBanner() {
 const benefits = [
   {
     icon: Compass,
-    title: "Clear Guidance",
-    body: "Straight answers about what's available and what it actually involves.",
+    title: "Clear Answers",
+    body: "We tell you what's available and what it means.",
   },
   {
     icon: Car,
-    title: "Vehicle-Focused Support",
-    body: "Advice anchored to your year, make and model — not a generic checklist.",
+    title: "Made for Your Car",
+    body: "Our advice fits your car, not just any car.",
   },
   {
     icon: Sparkles,
-    title: "Simple Experience",
-    body: "One conversation, ordered steps, and no technical vocabulary to decode.",
+    title: "Easy and Simple",
+    body: "One call, clear steps and no confusing words.",
   },
   {
     icon: LifeBuoy,
-    title: "Dedicated Assistance",
-    body: "Someone stays with your request from the first question to the last one.",
+    title: "A Real Person",
+    body: "We stay with you until your question is answered.",
   },
 ];
 
@@ -710,9 +705,9 @@ export function SupportSection() {
 
         <div>
           <Reveal delay={80}>
-            <p className="eyebrow">Why Satellite Drive</p>
+            <p className="eyebrow">Why Choose Us</p>
             <h2 className="mt-5 text-3xl leading-tight font-extrabold sm:text-4xl lg:text-[2.75rem]">
-              Support Designed Around Your Drive
+              Help that's easy to use
             </h2>
           </Reveal>
           <ul className="mt-10 grid gap-6 sm:grid-cols-2">
@@ -738,23 +733,23 @@ export function SupportSection() {
 
 const labels = [
   {
-    title: "Infotainment display",
-    body: "The central screen where channels, sources and settings live.",
+    title: "The screen",
+    body: "Where you pick channels and change settings.",
     pos: "left-[6%] top-[10%]",
   },
   {
-    title: "Steering controls",
-    body: "Change source or station without taking your hands off the wheel.",
+    title: "Steering wheel buttons",
+    body: "Change the station without taking your hands off the wheel.",
     pos: "left-[6%] bottom-[10%]",
   },
   {
-    title: "Audio system",
-    body: "Speakers, amplification and tuning shape how everything sounds.",
+    title: "Speakers",
+    body: "They decide how good your music sounds.",
     pos: "right-[6%] top-[10%]",
   },
   {
-    title: "Connected features",
-    body: "Streaming, navigation audio and phone integration working together.",
+    title: "Phone and apps",
+    body: "Play music from your phone, and hear directions.",
     pos: "right-[6%] bottom-[10%]",
   },
 ];
@@ -765,15 +760,14 @@ export function Technology() {
       <div className="mx-auto max-w-[88rem] px-5 py-24 lg:px-10 lg:py-32">
         <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
           <Reveal>
-            <p className="eyebrow">Technology</p>
+            <p className="eyebrow">Inside Your Car</p>
             <h2 className="mt-5 max-w-xl text-3xl leading-tight font-extrabold sm:text-4xl lg:text-[2.75rem]">
-              Technology That Fits Into Your Drive
+              Know the parts of your car audio
             </h2>
           </Reveal>
           <Reveal delay={90}>
             <p className="max-w-md text-sm leading-relaxed text-muted-foreground">
-              Modern vehicle entertainment blends audio, connectivity, navigation and digital
-              controls into one system. Here's how the pieces relate to each other.
+              Your car's sound system has a few main parts. Here's what each one does.
             </p>
           </Reveal>
         </div>
@@ -826,19 +820,19 @@ export function Technology() {
 const testimonials = [
   {
     quote:
-      "I had no idea whether my SUV was already set up for satellite radio. They asked for the year and trim, explained what that usually means, and I finally understood my own dashboard.",
+      "I didn't know if my SUV could get satellite radio. They asked a few questions and explained it in a way I understood.",
     name: "Denise R.",
     detail: "Crossover owner · Ohio",
   },
   {
     quote:
-      "What I appreciated most was that nobody rushed me. I asked the same question twice and got a patient answer both times, with the options laid out side by side.",
+      "Nobody rushed me. I asked the same question twice and they answered kindly both times.",
     name: "Marcus T.",
     detail: "Daily commuter · Texas",
   },
   {
     quote:
-      "The whole thing took one short call. They told me what information I'd need, what the steps looked like, and left the decision entirely to me.",
+      "It took one short call. They told me what to do and left the choice up to me.",
     name: "Priya S.",
     detail: "Sedan owner · New Jersey",
   },
@@ -851,9 +845,9 @@ export function Testimonials() {
       className="mx-auto max-w-[88rem] px-5 py-24 lg:px-10 lg:py-32"
     >
       <Reveal>
-        <p className="eyebrow">Customer Experience</p>
+        <p className="eyebrow">Kind Words</p>
         <h2 className="mt-5 max-w-2xl text-3xl leading-tight font-extrabold sm:text-4xl lg:text-[2.75rem]">
-          Drivers Deserve a Simpler Experience
+          What people say about us
         </h2>
       </Reveal>
 
@@ -882,35 +876,35 @@ export function Testimonials() {
 const faqs = [
   {
     q: "What is satellite radio?",
-    a: "Satellite radio is a subscription-based audio service delivered by satellite rather than local AM/FM towers. Because the signal is broadcast over a wide area, coverage generally stays consistent across long drives, and channel line-ups typically include music, talk, sports and news.",
+    a: "It's a radio service you pay for. The signal comes from space instead of a local tower, so it usually works on long drives. You can listen to music, talk shows, sports and news.",
   },
   {
-    q: "Does my vehicle support satellite radio?",
-    a: "It depends on the year, make, model and how that specific vehicle was equipped when it was built. Many newer vehicles include the necessary hardware from the factory, while others may not. Sharing your vehicle details with us is the fastest way to get a clearer picture.",
+    q: "Will it work in my car?",
+    a: "It depends on the year, make and model. Many newer cars come ready for it and some don't. Tell us about your car and we'll let you know.",
   },
   {
-    q: "How can vehicle compatibility be checked?",
-    a: "Use the compatibility form on this page to send us your vehicle year, make and model. A specialist reviews the details and follows up with general guidance about which entertainment options may be relevant to that vehicle.",
+    q: "How do I find out?",
+    a: "Fill in the short form on this page with your car's year, make and model, or just call us. We'll look at it and explain your options.",
   },
   {
-    q: "Can older vehicles use satellite radio?",
-    a: "In many cases there are still options for older vehicles, though the approach can differ from a factory-equipped car. We can explain the general possibilities so you understand what may or may not apply to your situation.",
+    q: "Can an older car use it?",
+    a: "Often, yes. It may just work a little differently. We'll explain what's possible for your car.",
   },
   {
-    q: "Is additional equipment required?",
-    a: "Sometimes. Vehicles without built-in capability may require additional equipment to receive a satellite signal, while factory-equipped vehicles often do not. Requirements vary, so we look at your specific vehicle before suggesting anything.",
+    q: "Do I need extra equipment?",
+    a: "Sometimes. A car without a built-in radio may need a small add-on. A car that has one usually doesn't. We check your car before suggesting anything.",
   },
   {
-    q: "How does activation generally work?",
-    a: "Activation typically involves identifying the vehicle or receiver, selecting a service option with the provider, and completing their sign-up process. We explain what the steps usually look like and what information tends to be requested.",
+    q: "How do I turn it on?",
+    a: "You'll usually need your radio's ID, a plan, and a few personal details. We'll tell you each step and what to have ready.",
   },
   {
-    q: "Can I get help choosing an option?",
-    a: "Yes. That's the core of what we do. We compare the paths that may be available for your vehicle, describe the trade-offs in plain language, and leave the final decision with you.",
+    q: "Can you help me choose?",
+    a: "Yes, that's what we do. We explain your options in plain words, and the choice is always yours.",
   },
   {
-    q: "How do I contact support?",
-    a: `Call ${SITE_PHONE.display}. Our team is available Monday to Friday, 8:00 AM to 8:00 PM ET, and Saturday, 9:00 AM to 5:00 PM ET.`,
+    q: "How do I reach you?",
+    a: `Call ${SITE_PHONE.display}. We're open Monday to Friday, 8:00 AM to 8:00 PM ET, and Saturday, 9:00 AM to 5:00 PM ET.`,
   },
 ];
 
@@ -923,11 +917,10 @@ export function Faq() {
             <div className="lg:sticky lg:top-28">
               <p className="eyebrow">FAQ</p>
               <h2 className="mt-5 text-3xl leading-tight font-extrabold sm:text-4xl">
-                Questions, answered plainly
+                Questions and answers
               </h2>
               <p className="mt-5 text-sm leading-relaxed text-muted-foreground">
-                Still unsure about something? Send us your vehicle details and we'll answer in
-                context of your car.
+                Still have a question? Give us a call and we'll be happy to help.
               </p>
               <a
                 href={`tel:${SITE_PHONE.raw}`}
@@ -978,13 +971,13 @@ export function FinalCta() {
         <div className="panel mx-auto max-w-4xl p-9 text-center sm:p-14">
           <Reveal>
             <h2 className="text-3xl leading-tight font-extrabold sm:text-4xl lg:text-5xl">
-              Ready to Explore Your In-Car Entertainment Options?
+              Ready to get your radio working?
             </h2>
           </Reveal>
           <Reveal delay={100}>
             <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground">
-              Get clear, vehicle-specific guidance and understand what may work with your car before
-              you commit to anything. One conversation is usually all it takes.
+              Give us a call. We'll explain your options in plain words, and you decide what to do.
+              One call is usually enough.
             </p>
           </Reveal>
           <Reveal delay={180}>
@@ -1003,7 +996,7 @@ export function FinalCta() {
                 <Headphones className="size-3.5 text-primary" /> {SITE_PHONE.display}
               </span>
               <span className="inline-flex items-center gap-2">
-                <KeyRound className="size-3.5 text-primary" /> No obligation
+                <KeyRound className="size-3.5 text-primary" /> No pressure
               </span>
             </p>
           </Reveal>

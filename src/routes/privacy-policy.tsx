@@ -17,27 +17,27 @@ function PrivacyPolicyPage() {
         
         <div className="mt-8 space-y-6 text-sm leading-relaxed text-muted-foreground">
           <p>
-            At Satellite Drive Audio (satellitedriveaudio.com), we respect your privacy and are committed to protecting any personal information you share with us.
+            We respect your privacy and look after any information you share with us.
           </p>
 
           <h2 className="text-xl font-bold text-foreground">1. Information We Collect</h2>
           <p>
-            We collect vehicle details (year, make, model) submitted through our compatibility form, as well as contact information (name, phone, email) provided when requesting assistance.
+            We collect your car's year, make and model when you fill in our form. We also collect your name, phone number and email if you give them to us when asking for help.
           </p>
 
           <h2 className="text-xl font-bold text-foreground">2. How We Use Your Information</h2>
           <p>
-            Your information is used solely to evaluate vehicle compatibility, answer your inquiries, and provide personalized guidance regarding in-car satellite radio and entertainment options.
+            We use your information only to answer your questions and help you with your car radio.
           </p>
 
-          <h2 className="text-xl font-bold text-foreground">3. Information Sharing</h2>
+          <h2 className="text-xl font-bold text-foreground">3. Sharing Your Information</h2>
           <p>
-            We do not sell, rent, or trade your personal information to third parties.
+            We do not sell or trade your personal information.
           </p>
 
-          <h2 className="text-xl font-bold text-foreground">4. Contact Information</h2>
+          <h2 className="text-xl font-bold text-foreground">4. Contact Us</h2>
           <p>
-            If you have questions regarding this privacy policy, please contact us at {SITE_PHONE.display}.
+            Questions about this policy? Call us at {SITE_PHONE.display}.
           </p>
         </div>
       </main>

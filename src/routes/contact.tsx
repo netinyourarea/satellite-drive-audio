@@ -16,10 +16,10 @@ function ContactPage() {
           <div className="mx-auto max-w-4xl px-5">
             <p className="eyebrow">Contact Us</p>
             <h1 className="mt-4 text-4xl font-extrabold sm:text-5xl">
-              Get in Touch with Satellite Drive Audio
+              We'd love to hear from you
             </h1>
             <p className="mt-4 text-muted-foreground text-lg">
-              Have questions about your car audio options? We're here to help.
+              Have a question about your car radio? Give us a call.
             </p>
           </div>
         </section>

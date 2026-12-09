@@ -17,17 +17,17 @@ function RefundPolicyPage() {
         
         <div className="mt-8 space-y-6 text-sm leading-relaxed text-muted-foreground">
           <p>
-            At Satellite Drive Audio, we strive to deliver transparent, helpful guidance regarding your vehicle's audio and satellite entertainment options.
+            We want to be clear and fair with you.
           </p>
 
-          <h2 className="text-xl font-bold text-foreground">1. Consultation Services</h2>
+          <h2 className="text-xl font-bold text-foreground">1. Our Help</h2>
           <p>
-            Our initial compatibility guidance and assistance conversations are provided without obligation. If you purchase any paid consulting or assistance service, refund terms will be clearly specified prior to purchase.
+            Our first conversation with you is free and comes with no obligation. If you ever buy a paid service from us, we'll tell you the refund terms before you pay.
           </p>
 
-          <h2 className="text-xl font-bold text-foreground">2. Customer Support</h2>
+          <h2 className="text-xl font-bold text-foreground">2. Questions About a Charge</h2>
           <p>
-            If you have any questions regarding a charge or service, please reach out to our team at {SITE_PHONE.display}.
+            If you have a question about a charge, call us at {SITE_PHONE.display}.
           </p>
         </div>
       </main>
