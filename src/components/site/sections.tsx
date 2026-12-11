@@ -9,7 +9,6 @@ import {
   MessageCircle,
   Sparkles,
   LifeBuoy,
-  Quote,
   Search,
 } from "lucide-react";
 import {
@@ -36,9 +35,9 @@ import ctaDash from "@/assets/cta-dash.jpg";
 /* ---------------------------------- Hero --------------------------------- */
 
 const stats = [
-  { value: "Mon–Sat", label: "We're Open" },
-  { value: "Free", label: "First Call" },
-  { value: "Plain", label: "Simple Answers" },
+  { value: "Setup", label: "Guidance" },
+  { value: "Signal", label: "Troubleshooting" },
+  { value: "Audio", label: "Product Help" },
 ];
 
 export function Hero() {
@@ -120,7 +119,7 @@ export function Hero() {
                 className="size-2 rounded-full animate-pulse"
                 style={{ background: "oklch(0.85 0.15 65)", boxShadow: "0 0 8px oklch(0.85 0.15 65)" }}
               />
-              Friendly help for your car radio
+              Vehicle radio guidance and in-car audio support
             </span>
           </div>
 
@@ -129,7 +128,7 @@ export function Hero() {
             className="hero-fade-up-2 mt-5 font-extrabold leading-[1.06] tracking-tight"
             style={{ fontSize: "clamp(2.4rem, 4.5vw, 3.6rem)", color: "#ffffff" }}
           >
-            Better{" "}
+            Your Radio,{" "}
             <span
               style={{
                 backgroundImage:
@@ -139,10 +138,10 @@ export function Hero() {
                 backgroundClip: "text",
               }}
             >
-              Car Radio,
+              Back in Control
             </span>
             <br />
-            Better Drives
+            For Every Drive
           </h1>
 
           {/* Body Paragraph */}
@@ -150,8 +149,9 @@ export function Hero() {
             className="hero-fade-up-3 mt-4 text-base leading-relaxed"
             style={{ color: "oklch(0.9 0.005 80 / 0.88)" }}
           >
-            We help with satellite radio setup, signal problems and car audio upgrades. Call us, tell
-            us what you drive, and we'll guide you step by step.
+            Get straightforward help with satellite radio setup, reception concerns and compatible
+            vehicle audio equipment. Share the year, make and model of your vehicle so the guidance
+            can start with what you actually use.
           </p>
 
           {/* Key Benefit Highlights */}
@@ -187,6 +187,12 @@ export function Hero() {
             >
               Call {SITE_PHONE.display}
               <ArrowRight className="size-4 transition-transform duration-200 group-hover:translate-x-1" />
+            </a>
+            <a
+              href="/troubleshoot/"
+              className="inline-flex items-center justify-center gap-2 rounded-full border border-white/30 bg-white/10 px-7 py-3.5 text-sm font-bold text-white backdrop-blur-sm transition-colors hover:bg-white/20"
+            >
+              Troubleshoot a problem
             </a>
           </div>
 
@@ -227,22 +233,24 @@ export function AboutSplit() {
           <Reveal>
             <p className="eyebrow">About Us</p>
             <h2 className="mt-5 text-3xl leading-tight font-extrabold sm:text-4xl lg:text-[2.75rem]">
-              Car radios shouldn't be confusing
+              Clear audio guidance, built around your vehicle
             </h2>
           </Reveal>
           <Reveal delay={100}>
             <div className="mt-7 space-y-5 text-base leading-relaxed text-muted-foreground">
               <p>
-                The radio in a car used to be a simple dial. Today it is part of a screen, speakers and
-                an antenna, and it's hard to know what yours can do or what would improve it.
+                Vehicle entertainment systems now combine radios, screens, antennas and multiple
+                audio components. Satellite Drive Audio helps customers understand those options
+                without assuming that every setup works the same way.
               </p>
               <p>
-                We help with satellite radio equipment, vehicle audio and everyday questions. Tell us the
-                year, make and model of your car, and we'll explain what fits and what your options are.
+                We offer general assistance for radio setup, reception problems, activation
+                questions and vehicle audio products. We also help identify which equipment may
+                suit a particular dashboard or speaker layout.
               </p>
               <p>
-                No pressure and no technical words. Just clear answers from people who do this
-                every day.
+                The conversation begins with your vehicle and the issue you are experiencing.
+                From there, we explain the practical choices and next steps in straightforward terms.
               </p>
             </div>
           </Reveal>
@@ -292,29 +300,29 @@ export function AboutSplit() {
 const services = [
   {
     n: "01",
-    title: "Radio Setup and Equipment",
-    body: "Learn how satellite radio works, which tuner kit suits your car, and what you need to get it running.",
+    title: "Signal and Reception Assistance",
+    body: "Review interrupted reception, weak signals, antenna placement and display messages that may affect satellite radio listening.",
     img: svcRadio,
-    alt: "Car infotainment screen showing a radio interface at night",
+    alt: "Satellite radio interface in a vehicle dashboard",
   },
   {
     n: "02",
-    title: "Will It Work in My Car?",
-    body: "Tell us the year, make and model of your car. We'll explain which radios, head units and speakers may suit it.",
+    title: "Radio Setup and Activation Guidance",
+    body: "Get help preparing a compatible tuner or head unit, locating radio information and understanding what activation-related steps may apply.",
     img: svcWheel,
-    alt: "Close-up of steering wheel audio control buttons in a modern car",
+    alt: "Vehicle steering wheel controls and dashboard",
   },
   {
     n: "03",
-    title: "Signal and Antenna Help",
-    body: "Dropouts or a weak signal? We'll talk through antenna placement, cables and the usual causes.",
+    title: "Technical Troubleshooting",
+    body: "Work through missing channels, loading screens, audio interruptions, connection concerns and other radio or infotainment errors.",
     img: svcConsole,
-    alt: "Center console rotary controller and digital display in a premium car",
+    alt: "Center console with vehicle infotainment controls",
   },
   {
     n: "04",
-    title: "Help With Your Car Audio",
-    body: "Thinking about a touchscreen, speakers or a subwoofer? Or confused by a setting? We'll help you work it out.",
+    title: "Vehicle Audio Assistance",
+    body: "Discuss touchscreen receivers, component speakers, powered subwoofers and the general compatibility considerations for your car, truck or SUV.",
     img: svcAudio,
     alt: "Premium car door speaker grille with ambient lighting",
   },
@@ -581,23 +589,23 @@ export function Compatibility() {
 const steps = [
   {
     n: "01",
-    title: "Tell us about your car",
-    body: "Give us the year, make and model, and what you want from your audio.",
+    title: "Describe the vehicle",
+    body: "Share the year, make, model and the radio or audio equipment already installed.",
   },
   {
     n: "02",
-    title: "Check compatibility",
-    body: "We look at what fits your car and explain your options in plain words.",
+    title: "Identify the problem or goal",
+    body: "Tell us what you are hearing, seeing on screen or planning to add.",
   },
   {
     n: "03",
-    title: "Get clear help",
-    body: "We answer your questions and walk you through each step, from setup to signal.",
+    title: "Review the available options",
+    body: "Use the vehicle details to discuss compatibility, setup and safe general troubleshooting.",
   },
   {
     n: "04",
-    title: "Enquire and enjoy",
-    body: "Call us about the equipment you've chosen, then get back on the road with better sound.",
+    title: "Choose a clear next step",
+    body: "Enquire about suitable products or continue into the troubleshooting checklist without pressure.",
   },
 ];
 
@@ -680,23 +688,23 @@ export function CinematicBanner() {
 const benefits = [
   {
     icon: Compass,
-    title: "Clear Answers",
-    body: "We explain the equipment and options so you know what you're choosing.",
+    title: "Vehicle-First Guidance",
+    body: "Recommendations begin with the year, make, model and installed equipment rather than a one-size-fits-all answer.",
   },
   {
     icon: Car,
-    title: "Made for Your Car",
-    body: "We check compatibility for your year, make and model first.",
+    title: "Compatibility Review",
+    body: "Product and connection questions are discussed against the features and layout of the vehicle.",
   },
   {
     icon: Sparkles,
-    title: "Easy and Simple",
-    body: "Easy to reach by phone, with clear steps and no confusing words.",
+    title: "Straightforward Explanations",
+    body: "Technical topics are broken into practical options and the steps needed to investigate them.",
   },
   {
     icon: LifeBuoy,
-    title: "A Real Person",
-    body: "A real person who stays with you until your question is answered.",
+    title: "Support with a Next Step",
+    body: "Each conversation ends with a clear list of what to check, ask or confirm before changing equipment.",
   },
 ];
 
@@ -738,6 +746,77 @@ export function SupportSection() {
             ))}
           </ul>
         </div>
+      </div>
+    </section>
+  );
+}
+
+/* -------------------------- Troubleshooting preview ----------------------- */
+
+const troubleshootingPreview = [
+  {
+    title: "Weak or interrupted signal",
+    body: "Check sky visibility, antenna placement and the exact message shown on the radio.",
+  },
+  {
+    title: "Activation not completed",
+    body: "Confirm the radio ID, selected service and whether the current vehicle setup matches the account.",
+  },
+  {
+    title: "Channels or audio missing",
+    body: "Separate channel-specific issues from full-system audio, connection or source problems.",
+  },
+  {
+    title: "Fit and compatibility questions",
+    body: "Review the vehicle year, trim, factory system and equipment before selecting components.",
+  },
+];
+
+export function TroubleshootingPreview() {
+  return (
+    <section id="troubleshooting-preview" className="border-y border-border bg-surface/30">
+      <div className="mx-auto max-w-[88rem] px-5 py-24 lg:px-10 lg:py-32">
+        <Reveal>
+          <p className="eyebrow">Start Here</p>
+          <h2 className="mt-5 max-w-2xl text-3xl leading-tight font-extrabold sm:text-4xl">
+            Trouble with your in-car radio?
+          </h2>
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
+            Begin with the symptom you recognize, then follow safe general checks or call for
+            vehicle-specific guidance.
+          </p>
+        </Reveal>
+
+        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {troubleshootingPreview.map((item, i) => (
+            <Reveal key={item.title} delay={i * 80}>
+              <article className="h-full rounded-2xl border border-border bg-background/60 p-7">
+                <span className="font-display text-xs font-bold tracking-[0.18em] text-primary">
+                  0{i + 1}
+                </span>
+                <h3 className="mt-4 text-lg font-bold">{item.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{item.body}</p>
+              </article>
+            </Reveal>
+          ))}
+        </div>
+
+        <Reveal delay={160}>
+          <div className="mt-10 flex flex-wrap gap-3">
+            <a
+              href="/troubleshoot/"
+              className="inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3.5 text-sm font-bold text-primary-foreground"
+            >
+              Open Troubleshooting Guide <ArrowRight className="size-4" />
+            </a>
+            <a
+              href={`tel:${SITE_PHONE.raw}`}
+              className="inline-flex items-center gap-2 rounded-full border border-primary px-7 py-3.5 text-sm font-bold text-primary"
+            >
+              Call {SITE_PHONE.display}
+            </a>
+          </div>
+        </Reveal>
       </div>
     </section>
   );
@@ -829,92 +908,36 @@ export function Technology() {
   );
 }
 
-/* ------------------------------ Testimonials ------------------------------ */
-
-const testimonials = [
-  {
-    quote:
-      "I didn't know if my SUV could get satellite radio. They asked a few questions and explained it in a way I understood.",
-    name: "Denise R.",
-    detail: "Crossover owner · Ohio",
-  },
-  {
-    quote:
-      "Nobody rushed me. I asked the same question twice and they answered kindly both times.",
-    name: "Marcus T.",
-    detail: "Daily commuter · Texas",
-  },
-  {
-    quote:
-      "It took one short call. They told me what to do and left the choice up to me.",
-    name: "Priya S.",
-    detail: "Sedan owner · New Jersey",
-  },
-];
-
-export function Testimonials() {
-  return (
-    <section
-      id="satellite-radio"
-      className="mx-auto max-w-[88rem] px-5 py-24 lg:px-10 lg:py-32"
-    >
-      <Reveal>
-        <p className="eyebrow">Kind Words</p>
-        <h2 className="mt-5 max-w-2xl text-3xl leading-tight font-extrabold sm:text-4xl lg:text-[2.75rem]">
-          What people say about us
-        </h2>
-      </Reveal>
-
-      <ul className="mt-14 grid gap-6 lg:grid-cols-3">
-        {testimonials.map((t, i) => (
-          <Reveal as="li" key={t.name} delay={i * 110}>
-            <figure className="flex h-full flex-col justify-between rounded-2xl border border-border bg-surface/50 p-8 transition-colors duration-300 hover:border-primary/40">
-              <Quote className="size-6 text-primary/70" />
-              <blockquote className="mt-6 text-sm leading-relaxed text-foreground/85">
-                {t.quote}
-              </blockquote>
-              <figcaption className="mt-8 border-t border-border pt-5">
-                <p className="font-display text-sm font-bold">{t.name}</p>
-                <p className="mt-1 text-xs text-muted-foreground">{t.detail}</p>
-              </figcaption>
-            </figure>
-          </Reveal>
-        ))}
-      </ul>
-    </section>
-  );
-}
-
 /* ----------------------------------- FAQ ---------------------------------- */
 
 const faqs = [
   {
-    q: "What is satellite radio?",
-    a: "It's a radio service you pay for. The signal comes from space instead of a local tower, so it usually works on long drives. You can listen to music, talk shows, sports and news.",
+    q: "What types of vehicle audio products are available?",
+    a: "The product range includes satellite radio tuner kits, touchscreen head units, component speaker systems and compact powered subwoofers. Details and fit guidance vary, so vehicle information helps determine what may be suitable.",
   },
   {
-    q: "Will it work in my car?",
-    a: "It depends on the year, make and model. Many newer cars come ready for it and some don't. Tell us about your car and we'll let you know.",
+    q: "Can you help with satellite radio setup?",
+    a: "Yes. We can explain common setup steps, help you locate radio information and discuss activation requirements. Service activation and subscription services are handled according to the provider associated with the radio.",
   },
   {
-    q: "How do I find out?",
-    a: "Fill in the short form on this page with your car's year, make and model, or just call us. We'll look at it and explain your options.",
+    q: "What should I do if the radio loses its signal?",
+    a: "Start with simple checks: confirm the antenna is connected, move to an open area when safe, and review the radio display for a specific message. Persistent problems may require equipment or vehicle-specific assistance.",
   },
   {
-    q: "Can an older car use it?",
-    a: "Often, yes. It may just work a little differently. We'll explain what's possible for your car.",
+    q: "Can you help with activation problems?",
+    a: "We can explain what information is generally needed and help review the basic symptoms. Actual account changes, subscriptions and activation commands must be handled through the applicable radio service provider.",
   },
   {
-    q: "Do I need extra equipment?",
-    a: "Sometimes. A car without a built-in radio may need a small add-on. A car that has one usually doesn't. We check your car before suggesting anything.",
+    q: "How do I know whether a product fits my vehicle?",
+    a: "Compatibility depends on the year, make, model and installed system. Share those details before making a purchase so the fit and connection requirements can be reviewed.",
   },
   {
-    q: "How do I turn it on?",
-    a: "You'll usually need your radio's ID, a service plan, and a few personal details. We'll tell you each step and what to have ready. Moving to a new car? See the setup section above.",
+    q: "Do I need a separate subscription?",
+    a: "Many satellite radio services require a separate subscription. The exact plan, availability and account process are controlled by the service provider.",
   },
   {
-    q: "Can you help me choose?",
-    a: "Yes, that's what we do. We explain your options in plain words, and the choice is always yours.",
+    q: "Is installation guidance available?",
+    a: "We can explain general preparation and product connection concepts. Complex installation or electrical work should be handled by a qualified installer familiar with the vehicle.",
   },
   {
     q: "How do I reach you?",
@@ -1001,6 +1024,12 @@ export function FinalCta() {
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-8 py-4 text-sm font-bold text-primary-foreground transition-transform duration-200 hover:scale-[1.02]"
               >
                 <MessageCircle className="size-4" /> Call {SITE_PHONE.display}
+              </a>
+              <a
+                href="/troubleshoot/"
+                className="inline-flex items-center justify-center gap-2 rounded-full border border-primary/60 bg-background/70 px-8 py-4 text-sm font-bold text-foreground"
+              >
+                <LifeBuoy className="size-4" /> Troubleshooting Guide
               </a>
             </div>
           </Reveal>

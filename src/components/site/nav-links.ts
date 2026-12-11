@@ -13,7 +13,6 @@
  *  #services       → Services        (services page / homepage)
  *  #compatibility  → Compatibility   (services page / homepage)
  *  #how-it-works   → HowItWorks      (services page / homepage)
- *  #satellite-radio→ Testimonials    (homepage)
  *  #faq            → Faq             (contact page / homepage)
  *  #contact        → FinalCta        (contact page / homepage)
  *  #support        → SupportSection  (homepage)
@@ -21,9 +20,8 @@
 
 export const navLinks: { label: string; href: string }[] = [
   { label: "Home",                 href: "/" },
-  { label: "Services",             href: "/services/" },
-  { label: "Products",             href: "/products/" },
-  { label: "About Us",             href: "/about-us/" },
-  { label: "FAQ",                  href: "/contact/#faq" },
+  { label: "About",                href: "/about-us/" },
+  { label: "Our Products",         href: "/products/" },
+  { label: "Troubleshoot",         href: "/troubleshoot/" },
   { label: "Contact",              href: "/contact/" },
 ];

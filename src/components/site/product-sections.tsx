@@ -16,10 +16,11 @@ export function ProductShowcase() {
         <Reveal>
           <p className="eyebrow">Our Products</p>
           <h2 className="mt-5 max-w-xl text-3xl leading-tight font-extrabold sm:text-4xl lg:text-[2.75rem]">
-            Four products we stand behind
+            Equipment for radio, display and speaker upgrades
           </h2>
           <p className="mt-4 max-w-xl text-muted-foreground">
-            Radio, screen, speakers and bass, picked to work well together in your car.
+            Review a satellite radio tuner, touchscreen receiver, component speakers or compact
+            powered subwoofer. Vehicle compatibility and connection requirements should be confirmed before purchase.
           </p>
         </Reveal>
 
@@ -45,9 +46,17 @@ export function ProductShowcase() {
                   <p className="text-sm leading-relaxed text-muted-foreground sm:text-base">
                     {p.short}
                   </p>
-                  <a href={callHref} className={`${btn} mt-auto w-fit`}>
-                    <Phone className="size-4" /> Call Now
-                  </a>
+                  <div className="mt-auto flex flex-wrap gap-3">
+                    <a
+                      href={`/products/#${p.id}`}
+                      className="inline-flex items-center gap-2 rounded-md border border-primary px-5 py-3 text-sm font-bold text-primary transition-colors hover:bg-primary hover:text-primary-foreground"
+                    >
+                      Product Details <ArrowRight className="size-4" />
+                    </a>
+                    <a href={callHref} className={`${btn} px-5 py-3`}>
+                      <Phone className="size-4" /> Enquire
+                    </a>
+                  </div>
                 </div>
               </article>
             </Reveal>

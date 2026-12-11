@@ -1,14 +1,15 @@
-import { Phone, Radio } from "lucide-react";
+import { Mail, Phone, Radio } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 import { SITE_PHONE } from "@/lib/site-contact";
 
 const columns = [
   {
-    title: "Company",
+    title: "Explore",
     links: [
-      { label: "About Us",       href: "/about-us/" },
-      { label: "Services",       href: "/services/" },
-      { label: "FAQ",            href: "/contact/#faq" },
+      { label: "Home",           href: "/" },
+      { label: "About",          href: "/about-us/" },
+      { label: "Our Products",   href: "/products/" },
+      { label: "Troubleshoot",   href: "/troubleshoot/" },
       { label: "Contact",        href: "/contact/" },
     ],
   },
@@ -17,7 +18,7 @@ const columns = [
     links: [
       { label: "Privacy Policy",     href: "/privacy-policy/" },
       { label: "Terms & Conditions", href: "/terms-of-service/" },
-      { label: "Refund Policy",      href: "/refund-policy/" },
+      { label: "Disclaimer",         href: "/disclaimer/" },
     ],
   },
 ];
@@ -42,6 +43,12 @@ export function SiteFooter() {
                 <Phone className="mt-0.5 size-4 shrink-0 text-primary" />
                 <a href={`tel:${SITE_PHONE.raw}`} className="hover:text-primary transition-colors">
                   {SITE_PHONE.display}
+                </a>
+              </li>
+              <li className="flex items-start gap-3">
+                <Mail className="mt-0.5 size-4 shrink-0 text-primary" />
+                <a href="mailto:support@satellitedriveaudio.com" className="hover:text-primary transition-colors">
+                  support@satellitedriveaudio.com
                 </a>
               </li>
             </ul>
@@ -80,7 +87,7 @@ export function SiteFooter() {
         </div>
 
         <div className="mt-8 flex flex-col gap-3 border-t border-border pt-8 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} Satellite Drive Audio. All rights reserved.</p>
+          <p>Satellite Drive Audio</p>
           <p>Independent car radio help</p>
         </div>
       </div>

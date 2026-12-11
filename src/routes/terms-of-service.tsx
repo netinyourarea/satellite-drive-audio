@@ -13,7 +13,7 @@ function TermsOfServicePage() {
       <SiteHeader />
       <main className="mx-auto max-w-4xl px-5 pt-32 pb-24">
         <h1 className="text-3xl font-extrabold sm:text-4xl">Terms of Service</h1>
-        <p className="mt-2 text-sm text-muted-foreground">Last updated: August 12, 2026</p>
+        <p className="mt-2 text-sm text-muted-foreground">Last updated: December 11, 2026</p>
         
         <div className="mt-8 space-y-6 text-sm leading-relaxed text-muted-foreground">
           <p>

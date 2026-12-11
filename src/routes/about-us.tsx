@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/site/site-header";
 import { SiteFooter } from "@/components/site/site-footer";
-import { AboutSplit, Testimonials, SupportSection } from "@/components/site/sections";
+import { AboutSplit, SupportSection } from "@/components/site/sections";
 
 export const Route = createFileRoute("/about-us")({
   component: AboutUsPage,
@@ -25,7 +25,6 @@ function AboutUsPage() {
         </section>
         <AboutSplit />
         <SupportSection />
-        <Testimonials />
       </main>
       <SiteFooter />
     </div>

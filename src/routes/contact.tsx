@@ -19,8 +19,14 @@ function ContactPage() {
               We'd love to hear from you
             </h1>
             <p className="mt-4 text-muted-foreground text-lg">
-              Have a question about your car radio? Give us a call.
+              Call or email for product guidance, setup questions or troubleshooting assistance.
             </p>
+            <div className="mt-6 flex flex-wrap justify-center gap-4 text-sm">
+              <a href="tel:+18887105965" className="font-bold text-primary">(888) 710-5965</a>
+              <a href="mailto:support@satellitedriveaudio.com" className="text-primary hover:underline">
+                support@satellitedriveaudio.com
+              </a>
+            </div>
           </div>
         </section>
         <FinalCta />
